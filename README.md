@@ -4,6 +4,7 @@
 
 Менеджер паролей для Windows x64 на Python и PySide6. 
 Хранит записи в зашифрованном локальном хранилище и поддерживает синхронизацию через Google Drive. 
+
 Отдельная [веб-версия](web/password-manager/README.md) работает с файлами того же формата PMVAULT.
 
 Возможности:
@@ -19,16 +20,22 @@
 ## Установка
 
 [Desktop: установщик PasswordsManager.exe](https://github.com/Ramaifs/PasswordsManager/releases/latest/download/PasswordsManager.exe) или [portable ZIP](https://github.com/Ramaifs/PasswordsManager/releases/latest/download/PasswordManager-portable.zip). 
+
 В установщике можно выбрать папку программы.
+
 В переносимой версии запустите `PasswordManager.exe` рядом с каталогом `_internal`. 
+
 P.S: Python для готовой сборки не нужен.
+
 
 Данные хранятся отдельно от программы: `%LOCALAPPDATA%\PersonalPasswordManager`. 
 При создании хранилища сохраните ключ восстановления отдельно. 
 Подробности - в [инструкции пользователя](USER_GUIDE.md).
 
 [Android: скачать APK](https://github.com/Ramaifs/PasswordsManager/releases/latest/download/PasswordManager-android.apk).
+
 Это [клиент сайта через системный браузер](android/README.md), для загрузки нужен интернет.
+
 На Android/iOS доступен Google-вход без всплывающего окна; открытое хранилище
 остаётся в исходной вкладке. На iOS используйте сайт в Safari.
 
@@ -70,5 +77,7 @@ py -3.14 -m venv .venv
 ~~Его JSON-формат поддерживается при импорте; пример с вымышленными данными — [legacy-demo.json](examples/legacy-demo.json).~~
 
 Собственный код распространяется на условиях [All Rights Reserved](LICENSE.txt). 
+
 Установка и использование готовой программы бесплатны; публичный доступ к исходникам не разрешает их изменение и распространение. 
+
 [Лицензии сторонних компонентов](THIRD_PARTY_NOTICES.md).
