@@ -2,7 +2,9 @@
 
 [Архитектура проекта: компоненты, данные и карта исходников](ARCHITECTURE.md).
 
-Версия 0.41. Менеджер паролей для Windows x64 на Python и PySide6. Хранит записи в зашифрованном локальном хранилище и поддерживает синхронизацию через Google Drive. Отдельная [веб-версия](web/password-manager/README.md) работает с файлами того же формата PMVAULT.
+Менеджер паролей для Windows x64 на Python и PySide6. 
+Хранит записи в зашифрованном локальном хранилище и поддерживает синхронизацию через Google Drive. 
+Отдельная [веб-версия](web/password-manager/README.md) работает с файлами того же формата PMVAULT.
 
 Возможности:
 
@@ -16,16 +18,21 @@
 
 ## Установка
 
-Версия 0.41: [установщик PasswordsManager.exe](https://github.com/Ramaifs/PasswordsManager/releases/download/v0.41/PasswordsManager.exe) или [portable ZIP](https://github.com/Ramaifs/PasswordsManager/releases/download/v0.41/PasswordManager-0.41-portable.zip). В установщике можно выбрать папку программы. В переносимой версии запустите `PasswordManager.exe` рядом с каталогом `_internal`. Python для готовой сборки не нужен.
+[Desktop: установщик PasswordsManager.exe](https://github.com/Ramaifs/PasswordsManager/releases/latest/download/PasswordsManager.exe) или [portable ZIP](https://github.com/Ramaifs/PasswordsManager/releases/latest/download/PasswordManager-portable.zip). 
+В установщике можно выбрать папку программы.
+В переносимой версии запустите `PasswordManager.exe` рядом с каталогом `_internal`. 
+P.S: Python для готовой сборки не нужен.
 
-Данные хранятся отдельно от программы: `%LOCALAPPDATA%\PersonalPasswordManager`. При создании хранилища сохраните ключ восстановления отдельно. Подробности — в [инструкции пользователя](USER_GUIDE.md).
+Данные хранятся отдельно от программы: `%LOCALAPPDATA%\PersonalPasswordManager`. 
+При создании хранилища сохраните ключ восстановления отдельно. 
+Подробности - в [инструкции пользователя](USER_GUIDE.md).
 
-Android 0.41: [скачать APK](https://github.com/Ramaifs/PasswordsManager/releases/download/v0.41/PasswordManager-0.41-android.apk).
+[Android: скачать APK](https://github.com/Ramaifs/PasswordsManager/releases/latest/download/PasswordManager-android.apk).
 Это [клиент сайта через системный браузер](android/README.md), для загрузки нужен интернет.
 На Android/iOS доступен Google-вход без всплывающего окна; открытое хранилище
 остаётся в исходной вкладке. На iOS используйте сайт в Safari.
 
-Локальная сборка 0.41: `releases/0.41/PasswordsManager.exe` и `releases/0.41/PasswordManager-0.41-portable.zip`. Для длительного входа Google на сайте нужна [настройка Worker](deployment/cloudflare-worker/README.md).
+Для длительного входа Google на сайте нужна [настройка Worker](deployment/cloudflare-worker/README.md).
 
 ## Разработка
 
@@ -59,6 +66,9 @@ py -3.14 -m venv .venv
 - [Архитектурные решения](docs/adr/0004-pyside6-arr.md).
 - [История изменений](CHANGELOG.md) и [изменения версии 0.41](docs/release-0.41.md).
 
-Исходный консольный проект: [Ramaifs/Passwords-Manager](https://github.com/Ramaifs/Passwords-Manager). Его JSON-формат поддерживается при импорте; пример с вымышленными данными — [legacy-demo.json](examples/legacy-demo.json).
+~~Исходный консольный проект: [Ramaifs/Passwords-Manager](https://github.com/Ramaifs/Passwords-Manager).~~
+~~Его JSON-формат поддерживается при импорте; пример с вымышленными данными — [legacy-demo.json](examples/legacy-demo.json).~~
 
-Собственный код распространяется на условиях [All Rights Reserved](LICENSE.txt). Установка и использование готовой программы бесплатны; публичный доступ к исходникам не разрешает их изменение и распространение. [Лицензии сторонних компонентов](THIRD_PARTY_NOTICES.md).
+Собственный код распространяется на условиях [All Rights Reserved](LICENSE.txt). 
+Установка и использование готовой программы бесплатны; публичный доступ к исходникам не разрешает их изменение и распространение. 
+[Лицензии сторонних компонентов](THIRD_PARTY_NOTICES.md).
