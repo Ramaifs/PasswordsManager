@@ -1,0 +1,710 @@
+{
+  "licenses/DEPENDENCIES.json": {
+    "mtime": 1796326810.4952426,
+    "seen": 1796326920.6833537,
+    "ast_hash": "06ecea474f18771ff160cf9f83e93515",
+    "semantic_hash": ""
+  },
+  "release/manifest.json": {
+    "mtime": 1796326810.5316463,
+    "seen": 1796326920.6833537,
+    "ast_hash": "5084a703369cfe8ce47794717222bcb0",
+    "semantic_hash": ""
+  },
+  "source/android/MainActivity.java": {
+    "mtime": 1796326810.5337403,
+    "seen": 1796326920.6833537,
+    "ast_hash": "4aa4f77e20f0452dadfeabef1f4f3a44",
+    "semantic_hash": ""
+  },
+  "source/pc/Main.py": {
+    "mtime": 1796326810.5347953,
+    "seen": 1796326920.6833537,
+    "ast_hash": "4225203b0d482dc3da6e3fff737cd1d8",
+    "semantic_hash": ""
+  },
+  "source/pc/cloud.py": {
+    "mtime": 1796326810.5384052,
+    "seen": 1796326920.6833537,
+    "ast_hash": "95f9bc798aa44b6b6c6188d893a0d506",
+    "semantic_hash": ""
+  },
+  "source/pc/google-desktop.example.json": {
+    "mtime": 1796326810.5384052,
+    "seen": 1796326920.6833537,
+    "ast_hash": "5c7d62e8a8a672b3fc433170f8a71585",
+    "semantic_hash": ""
+  },
+  "source/pc/interface.py": {
+    "mtime": 1796326810.5399094,
+    "seen": 1796326920.6833537,
+    "ast_hash": "564a339e64057c685eb29d4cd4d8b4d7",
+    "semantic_hash": ""
+  },
+  "source/pc/updates.py": {
+    "mtime": 1796326810.540916,
+    "seen": 1796326920.6833537,
+    "ast_hash": "99f6b30ff6bef0995ffe9732e0e58478",
+    "semantic_hash": ""
+  },
+  "source/pc/vault.py": {
+    "mtime": 1796326810.5432632,
+    "seen": 1796326920.6833537,
+    "ast_hash": "3635fa4eb3a9bd46b7dfee15b201ea1a",
+    "semantic_hash": ""
+  },
+  "source/web/app.js": {
+    "mtime": 1796326810.549038,
+    "seen": 1796326920.6833537,
+    "ast_hash": "38fd533e924c75af5887c2fab13caf0a",
+    "semantic_hash": ""
+  },
+  "source/weblocal/launcher.py": {
+    "mtime": 1796326810.55273,
+    "seen": 1796326920.6833537,
+    "ast_hash": "78dfd2f58892cd15ab816e0d122e40cc",
+    "semantic_hash": ""
+  },
+  "tests/desktop_self_test.py": {
+    "mtime": 1796326810.553791,
+    "seen": 1796326920.6833537,
+    "ast_hash": "4cb2f53dac19724fa4ddbb13bb5355b2",
+    "semantic_hash": ""
+  },
+  "tests/test_localweb_shared_modules.py": {
+    "mtime": 1796326931.1422713,
+    "seen": 1796326957.6314557,
+    "ast_hash": "ec40a44b2bfd1aa72b5b876c7cc50f45",
+    "semantic_hash": ""
+  },
+  "tests/test_release_security.py": {
+    "mtime": 1796326931.1417174,
+    "seen": 1796326957.6314557,
+    "ast_hash": "a18658735e2183d3647aecd88bc8693f",
+    "semantic_hash": ""
+  },
+  "tests/test_vault_compatibility.py": {
+    "mtime": 1796326810.55591,
+    "seen": 1796326920.6833537,
+    "ast_hash": "abdc99dbba94ff29924a2fc6c051b315",
+    "semantic_hash": ""
+  },
+  "tests/vault-worker.mjs": {
+    "mtime": 1796326810.5570865,
+    "seen": 1796326920.6833537,
+    "ast_hash": "20c4a53d60d4716049db0a0ec7638d01",
+    "semantic_hash": ""
+  },
+  "tests/web-worker-browser.mjs": {
+    "mtime": 1796326810.558604,
+    "seen": 1796326920.6833537,
+    "ast_hash": "e98390f448f93de70e0c00e4fc89355b",
+    "semantic_hash": ""
+  },
+  "tools/build-android.py": {
+    "mtime": 1796326810.5597746,
+    "seen": 1796326920.6833537,
+    "ast_hash": "66eec8f915a3f74f18392ba8711185f0",
+    "semantic_hash": ""
+  },
+  "tools/build-desktop-installer.py": {
+    "mtime": 1796326810.5603018,
+    "seen": 1796326920.6833537,
+    "ast_hash": "792bd7440619ec177fe67d3b9b9b8603",
+    "semantic_hash": ""
+  },
+  "tools/build-desktop.py": {
+    "mtime": 1796326810.5618205,
+    "seen": 1796326920.6833537,
+    "ast_hash": "a42deab816fe43a6169ae98a392802f4",
+    "semantic_hash": ""
+  },
+  "tools/build-localweb.py": {
+    "mtime": 1796326810.5634894,
+    "seen": 1796326920.6833537,
+    "ast_hash": "3d20e457c599baa62c815ffd9e4d6b1d",
+    "semantic_hash": ""
+  },
+  "tools/build-web.py": {
+    "mtime": 1796326810.5639944,
+    "seen": 1796326920.6833537,
+    "ast_hash": "6e3defe5d8720e35302daa37a9b2fc36",
+    "semantic_hash": ""
+  },
+  "tools/package-release.py": {
+    "mtime": 1796326810.5650022,
+    "seen": 1796326920.6833537,
+    "ast_hash": "7f38cea7d96e91eed390a3002e0c4305",
+    "semantic_hash": ""
+  },
+  "tools/release-signing.py": {
+    "mtime": 1796326810.5660841,
+    "seen": 1796326920.6833537,
+    "ast_hash": "9358f0564bea6535e3f7667d52281271",
+    "semantic_hash": ""
+  },
+  "LICENSE.txt": {
+    "mtime": 1796326810.4402723,
+    "seen": 1796326920.6833537,
+    "ast_hash": "7e6ed6b59ab2b0069f2da695502aaa0b",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1796326810.441288,
+    "seen": 1796326920.6833537,
+    "ast_hash": "a7bb0105763e3bcf577eeda952b1c4db",
+    "semantic_hash": ""
+  },
+  "RELEASE_STATUS.md": {
+    "mtime": 1796326908.4644315,
+    "seen": 1796326920.6833537,
+    "ast_hash": "f2751119bb7c9bd7acd3b5851594bc0c",
+    "semantic_hash": ""
+  },
+  "SECURITY.md": {
+    "mtime": 1796326810.4422944,
+    "seen": 1796326920.6833537,
+    "ast_hash": "2e2866b1c4c205c73604262bd8e92c37",
+    "semantic_hash": ""
+  },
+  "THIRD_PARTY_NOTICES.md": {
+    "mtime": 1796326810.4433017,
+    "seen": 1796326920.6833537,
+    "ast_hash": "0b5bc81c7fc4f7496957ea10e261f5ba",
+    "semantic_hash": ""
+  },
+  "licenses/02ece5be19a7-Libpng.txt": {
+    "mtime": 1796326810.444636,
+    "seen": 1796326920.6833537,
+    "ast_hash": "7683018fcf0feda237ae954330f0d575",
+    "semantic_hash": ""
+  },
+  "licenses/03ecbb001850-BSD-3-Clause.txt": {
+    "mtime": 1796326810.4456909,
+    "seen": 1796326920.6833537,
+    "ast_hash": "58af230af3cc9a006b0118c19a3bf7f7",
+    "semantic_hash": ""
+  },
+  "licenses/064661806568-BSD-3-Clause.txt": {
+    "mtime": 1796326810.446242,
+    "seen": 1796326920.6833537,
+    "ast_hash": "58af230af3cc9a006b0118c19a3bf7f7",
+    "semantic_hash": ""
+  },
+  "licenses/0cc51f9148bb-LicenseRef-Qt-Commercial.txt": {
+    "mtime": 1796326810.4478161,
+    "seen": 1796326920.6833537,
+    "ast_hash": "811d41c87a9c28fe9c0d4ad4a9625485",
+    "semantic_hash": ""
+  },
+  "licenses/1034dccc55b5-Apache-2.0.txt": {
+    "mtime": 1796326810.451097,
+    "seen": 1796326920.6833537,
+    "ast_hash": "cb72c61ba628f3dfc11360efb49c476f",
+    "semantic_hash": ""
+  },
+  "licenses/16c74179228a-LicenseRef-Lcs-Telegraphics.txt": {
+    "mtime": 1796326810.4532032,
+    "seen": 1796326920.6833537,
+    "ast_hash": "b857b65db5af1c57beb054b455bf4838",
+    "semantic_hash": ""
+  },
+  "licenses/17a00d8b4670-LGPL-2.1-or-later.txt": {
+    "mtime": 1796326810.454254,
+    "seen": 1796326920.6833537,
+    "ast_hash": "409183cf4f9d63b4b3578b811717df6f",
+    "semantic_hash": ""
+  },
+  "licenses/1aa7d391d2e8-LICENSE.AGLFN.txt": {
+    "mtime": 1796326810.454769,
+    "seen": 1796326920.6833537,
+    "ast_hash": "6a9d3e0de6b362ecdb695b0a18a2c679",
+    "semantic_hash": ""
+  },
+  "licenses/1b8a91ab9811-Apache-2.0.txt": {
+    "mtime": 1796326810.4552794,
+    "seen": 1796326920.6833537,
+    "ast_hash": "cb72c61ba628f3dfc11360efb49c476f",
+    "semantic_hash": ""
+  },
+  "licenses/22ae45101c64-CC0-1.0.txt": {
+    "mtime": 1796326810.456319,
+    "seen": 1796326920.6833537,
+    "ast_hash": "473a7959b44c2f42c375d904305b6307",
+    "semantic_hash": ""
+  },
+  "licenses/22f52f529637-LICENSE.txt": {
+    "mtime": 1796326810.4573038,
+    "seen": 1796326920.6833537,
+    "ast_hash": "d273d63619c9aeaf15cdaf76422c4f87",
+    "semantic_hash": ""
+  },
+  "licenses/239637fe6b54-GFDL-1.3-no-invariants-only.txt": {
+    "mtime": 1796326810.4573038,
+    "seen": 1796326920.6833537,
+    "ast_hash": "dcd91ad3a5ed04c87040489409f5fe98",
+    "semantic_hash": ""
+  },
+  "licenses/23d2b80960a9-Qt-GPL-exception-1.0.txt": {
+    "mtime": 1796326810.4588099,
+    "seen": 1796326920.6833537,
+    "ast_hash": "4804a2aa54f10a005f23b1e38a32ddc0",
+    "semantic_hash": ""
+  },
+  "licenses/26d1b8f4c78a-X11.txt": {
+    "mtime": 1796326810.4593303,
+    "seen": 1796326920.6833537,
+    "ast_hash": "5a411d5a13b9a0587c95cf2057577644",
+    "semantic_hash": ""
+  },
+  "licenses/28d06445a507-LicenseRef-ICC-License.txt": {
+    "mtime": 1796326810.4608502,
+    "seen": 1796326920.6833537,
+    "ast_hash": "bd2d0ad638d0459ca06b71a3558c851b",
+    "semantic_hash": ""
+  },
+  "licenses/29df47d778ef-LICENSE.KHRONOS.txt": {
+    "mtime": 1796326810.4618504,
+    "seen": 1796326920.6833537,
+    "ast_hash": "8f665d6500b41ab057a8aa8f5f1efd7c",
+    "semantic_hash": ""
+  },
+  "licenses/2f05c66404b4-Imlib2.txt": {
+    "mtime": 1796326810.4623578,
+    "seen": 1796326920.6833537,
+    "ast_hash": "406b33b7590a6ff14d0e17bdab949236",
+    "semantic_hash": ""
+  },
+  "licenses/31816d80b5a6-LICENSE.LIBDBUS-1.txt": {
+    "mtime": 1796326810.4646866,
+    "seen": 1796326920.6833537,
+    "ast_hash": "bf8da7ddbf13fdacfe698d2f29b99707",
+    "semantic_hash": ""
+  },
+  "licenses/31db53bf675a-Zlib.txt": {
+    "mtime": 1796326810.4652438,
+    "seen": 1796326920.6833537,
+    "ast_hash": "cd01d889e0a2a554b21231056159af72",
+    "semantic_hash": ""
+  },
+  "licenses/3a14c15b75e2-LICENSE.txt": {
+    "mtime": 1796326810.466262,
+    "seen": 1796326920.6833537,
+    "ast_hash": "cc2d1cc2ae617ee395ea0b1c11fa82f0",
+    "semantic_hash": ""
+  },
+  "licenses/40c04138003e-LICENSE.txt": {
+    "mtime": 1796326810.469428,
+    "seen": 1796326920.6833537,
+    "ast_hash": "d2b27addf5f53ce05c5e4e34e8469706",
+    "semantic_hash": ""
+  },
+  "licenses/43014f923634-GFDL-1.3-no-invariants-only.txt": {
+    "mtime": 1796326810.4711025,
+    "seen": 1796326920.6833537,
+    "ast_hash": "dcd91ad3a5ed04c87040489409f5fe98",
+    "semantic_hash": ""
+  },
+  "licenses/44a22533e725-LICENSE.md": {
+    "mtime": 1796326810.4721522,
+    "seen": 1796326920.6833537,
+    "ast_hash": "29fd7d4b73a860934cfde34df6c03cb8",
+    "semantic_hash": ""
+  },
+  "licenses/4513233f44d7-blessing.txt": {
+    "mtime": 1796326810.4732082,
+    "seen": 1796326920.6833537,
+    "ast_hash": "c7e51e3d0fd2856e2281a11c8ba861ad",
+    "semantic_hash": ""
+  },
+  "licenses/46aa6bea8d10-LGPL-3.0-only.txt": {
+    "mtime": 1796326810.4737325,
+    "seen": 1796326920.6833537,
+    "ast_hash": "38138baa100d7259934590850bc0406e",
+    "semantic_hash": ""
+  },
+  "licenses/47b9eb3eb797-LicenseRef-SHA1-Public-Domain.txt": {
+    "mtime": 1796326810.4748173,
+    "seen": 1796326920.6833537,
+    "ast_hash": "627cad1b46640a804c6792f234a18a5d",
+    "semantic_hash": ""
+  },
+  "licenses/4cec15f5dcb1-LicenseRef-Qt-Commercial.txt": {
+    "mtime": 1796326810.4748173,
+    "seen": 1796326920.6833537,
+    "ast_hash": "811d41c87a9c28fe9c0d4ad4a9625485",
+    "semantic_hash": ""
+  },
+  "licenses/4f27260a939b-LICENSE.XML-Test-Suite.txt": {
+    "mtime": 1796326810.475353,
+    "seen": 1796326920.6833537,
+    "ast_hash": "c3e550b102607618c2fdbee43139b5b8",
+    "semantic_hash": ""
+  },
+  "licenses/5139e1a7c5ba-MIT.txt": {
+    "mtime": 1796326810.4766295,
+    "seen": 1796326920.6833537,
+    "ast_hash": "b00f81fc3272bfcc157805e57f969ef8",
+    "semantic_hash": ""
+  },
+  "licenses/51cac8cda7d7-LICENSE.txt": {
+    "mtime": 1796326810.477159,
+    "seen": 1796326920.6833537,
+    "ast_hash": "5c2fe5b2ec42ec633f30de66c147b853",
+    "semantic_hash": ""
+  },
+  "licenses/54d7667786d4-GPL-3.0-only.txt": {
+    "mtime": 1796326810.4782038,
+    "seen": 1796326920.6833537,
+    "ast_hash": "3c34afdc3adf82d2448f12715a255122",
+    "semantic_hash": ""
+  },
+  "licenses/572223db6383-IPL-1.0.txt": {
+    "mtime": 1796326810.4796762,
+    "seen": 1796326920.6833537,
+    "ast_hash": "92f01ed6152d315b02551601f9579ce2",
+    "semantic_hash": ""
+  },
+  "licenses/60ada7aac73a-LICENSE.txt": {
+    "mtime": 1796326810.4812825,
+    "seen": 1796326920.6833537,
+    "ast_hash": "2757a1d96d37041fa2791d19c3885b16",
+    "semantic_hash": ""
+  },
+  "licenses/63eb0dd89592-SPL-1.0.txt": {
+    "mtime": 1796326810.4823315,
+    "seen": 1796326920.6833537,
+    "ast_hash": "ca1371db424c4d10ab98705719745c72",
+    "semantic_hash": ""
+  },
+  "licenses/6913ca0cb2d4-LICENSE.COCOA.txt": {
+    "mtime": 1796326810.4828558,
+    "seen": 1796326920.6833537,
+    "ast_hash": "58e1d09b4a039f98d4dfb30d569f2f72",
+    "semantic_hash": ""
+  },
+  "licenses/72d22d38a4bf-LICENSE.txt": {
+    "mtime": 1796326810.4844272,
+    "seen": 1796326920.6833537,
+    "ast_hash": "4da484e0cdbff23df1f0da61f92b6e1e",
+    "semantic_hash": ""
+  },
+  "licenses/79a8e89df133-LicenseRef-Qt-Commercial.txt": {
+    "mtime": 1796326810.4851217,
+    "seen": 1796326920.6833537,
+    "ast_hash": "811d41c87a9c28fe9c0d4ad4a9625485",
+    "semantic_hash": ""
+  },
+  "licenses/80e7b8832be4-LICENSE.QEVENTDISPATCHER_CF.txt": {
+    "mtime": 1796326810.4856267,
+    "seen": 1796326920.6833537,
+    "ast_hash": "58e1d09b4a039f98d4dfb30d569f2f72",
+    "semantic_hash": ""
+  },
+  "licenses/874308e24a4f-BSL-1.0.txt": {
+    "mtime": 1796326810.4861631,
+    "seen": 1796326920.6833537,
+    "ast_hash": "6c51b3962ada73870eec74c167ab3452",
+    "semantic_hash": ""
+  },
+  "licenses/8b8cb2fa2d48-BSD-4-Clause.txt": {
+    "mtime": 1796326810.4867604,
+    "seen": 1796326920.6833537,
+    "ast_hash": "cfed8096a9cf9f5e6165515beffef42a",
+    "semantic_hash": ""
+  },
+  "licenses/8fe87c127a1a-GPL-2.0-or-later.txt": {
+    "mtime": 1796326810.487795,
+    "seen": 1796326920.6833537,
+    "ast_hash": "ffa10f40b98be2c2bc9608f56827ed23",
+    "semantic_hash": ""
+  },
+  "licenses/94c27eb0d001-LICENSE.XSVG.txt": {
+    "mtime": 1796326810.4898658,
+    "seen": 1796326920.6833537,
+    "ast_hash": "e0dcdc623cb00b664e69dd67676d1e14",
+    "semantic_hash": ""
+  },
+  "licenses/99337c4f3c7b-Bitstream-Vera.txt": {
+    "mtime": 1796326810.4903955,
+    "seen": 1796326920.6833537,
+    "ast_hash": "022b9db4a760dcf3f28f70f336c7bfaa",
+    "semantic_hash": ""
+  },
+  "licenses/9a4ba820d12f-LicenseRef-BSD-3-Clause-with-PCRE2-Binary-Like-Packages-Exception.txt": {
+    "mtime": 1796326810.491436,
+    "seen": 1796326920.6833537,
+    "ast_hash": "ad449b647a47d9410af2d0b0960dae02",
+    "semantic_hash": ""
+  },
+  "licenses/9b1c5277bd8a-Qt-GPL-exception-1.0.txt": {
+    "mtime": 1796326810.492047,
+    "seen": 1796326920.6833537,
+    "ast_hash": "4804a2aa54f10a005f23b1e38a32ddc0",
+    "semantic_hash": ""
+  },
+  "licenses/9b2e8922c507-MIT-Khronos-old.txt": {
+    "mtime": 1796326810.4930854,
+    "seen": 1796326920.6833537,
+    "ast_hash": "8269abe31df397d04a67e2ffa1e25059",
+    "semantic_hash": ""
+  },
+  "licenses/9e1492885f4a-LICENSE.txt": {
+    "mtime": 1796326810.4930854,
+    "seen": 1796326920.6833537,
+    "ast_hash": "b51058fead1aa71840b79527f5bffd3d",
+    "semantic_hash": ""
+  },
+  "licenses/CPython-3.12-LICENSE.txt": {
+    "mtime": 1796326810.4944534,
+    "seen": 1796326920.6833537,
+    "ast_hash": "8d681d3ce8ef0b0ab809db3ff1fa0e6b",
+    "semantic_hash": ""
+  },
+  "licenses/PYTHON-LICENSE.txt": {
+    "mtime": 1796326810.496309,
+    "seen": 1796326920.6833537,
+    "ast_hash": "fca5a10abed053b8fb31998a603097b0",
+    "semantic_hash": ""
+  },
+  "licenses/PySide6/LicenseRef-Qt-Commercial.txt": {
+    "mtime": 1796326810.4968328,
+    "seen": 1796326920.6833537,
+    "ast_hash": "811d41c87a9c28fe9c0d4ad4a9625485",
+    "semantic_hash": ""
+  },
+  "licenses/PySide6_Essentials/LicenseRef-Qt-Commercial.txt": {
+    "mtime": 1796326810.4973476,
+    "seen": 1796326920.6833537,
+    "ast_hash": "811d41c87a9c28fe9c0d4ad4a9625485",
+    "semantic_hash": ""
+  },
+  "licenses/a1a2cd11f240-HPND.txt": {
+    "mtime": 1796326810.4978657,
+    "seen": 1796326920.6833537,
+    "ast_hash": "563b1da3715b1e12aeee63ed41a932ef",
+    "semantic_hash": ""
+  },
+  "licenses/a3de9f27e7a6-BSD-3-Clause.txt": {
+    "mtime": 1796326810.498986,
+    "seen": 1796326920.6833537,
+    "ast_hash": "4e1d2ac9e44985bbaaaf3db21c103ce8",
+    "semantic_hash": ""
+  },
+  "licenses/ad855baaf60d-Xerox.txt": {
+    "mtime": 1796326810.5010314,
+    "seen": 1796326920.6833537,
+    "ast_hash": "851c6306de3b78788ef270df278d61f7",
+    "semantic_hash": ""
+  },
+  "licenses/ae8b1dcd4cf8-Linux-syscall-note.txt": {
+    "mtime": 1796326810.501558,
+    "seen": 1796326920.6833537,
+    "ast_hash": "182f614860ebfd7d415e25f3f7a99ef4",
+    "semantic_hash": ""
+  },
+  "licenses/b2ca525f6ed9-libpng-2.0.txt": {
+    "mtime": 1796326810.5041015,
+    "seen": 1796326920.6833537,
+    "ast_hash": "dcc4534b47b23eb3498447907258d8c7",
+    "semantic_hash": ""
+  },
+  "licenses/b3fa6b22c5bd-BSD-2-Clause.txt": {
+    "mtime": 1796326810.50518,
+    "seen": 1796326920.6833537,
+    "ast_hash": "d4d81ddf04b77a6bbb43638630e28427",
+    "semantic_hash": ""
+  },
+  "licenses/bcd095add9b4-AFL-2.1.txt": {
+    "mtime": 1796326810.5067756,
+    "seen": 1796326920.6833537,
+    "ast_hash": "00464e573595f822d11f7c9ef249539c",
+    "semantic_hash": ""
+  },
+  "licenses/bf44d1273302-GPL-3.0-only.txt": {
+    "mtime": 1796326810.5073466,
+    "seen": 1796326920.6833537,
+    "ast_hash": "3c34afdc3adf82d2448f12715a255122",
+    "semantic_hash": ""
+  },
+  "licenses/c02712b2436e-LICENSE.QIMAGETRANSFORM.txt": {
+    "mtime": 1796326810.5078661,
+    "seen": 1796326920.6833537,
+    "ast_hash": "2b17b61d18199d9decb00121d2465318",
+    "semantic_hash": ""
+  },
+  "licenses/c18dd5de74b2-LICENSE.txt": {
+    "mtime": 1796326810.5083852,
+    "seen": 1796326920.6833537,
+    "ast_hash": "23674b01cf51d68f67b148ce8bf3f089",
+    "semantic_hash": ""
+  },
+  "licenses/c22fe93d634c-LICENSE.txt": {
+    "mtime": 1796326810.5089135,
+    "seen": 1796326920.6833537,
+    "ast_hash": "bd2d0ad638d0459ca06b71a3558c851b",
+    "semantic_hash": ""
+  },
+  "licenses/c2af037791fe-FTL.txt": {
+    "mtime": 1796326810.509441,
+    "seen": 1796326920.6833537,
+    "ast_hash": "02891d3fb5adadff2546b4279649112b",
+    "semantic_hash": ""
+  },
+  "licenses/c61b69b6e02d-GPL-3.0-only.txt": {
+    "mtime": 1796326810.5107057,
+    "seen": 1796326920.6833537,
+    "ast_hash": "3c34afdc3adf82d2448f12715a255122",
+    "semantic_hash": ""
+  },
+  "licenses/c74cf9dbd24f-LICENSE.txt": {
+    "mtime": 1796326810.5117724,
+    "seen": 1796326920.6833537,
+    "ast_hash": "cb0040dda1e062046ea83d6e1d6174c9",
+    "semantic_hash": ""
+  },
+  "licenses/cbc2d8052e6f-LICENSE.txt": {
+    "mtime": 1796326810.512824,
+    "seen": 1796326920.6833537,
+    "ast_hash": "65ddf5501118744fd662aa689d0fb89a",
+    "semantic_hash": ""
+  },
+  "licenses/ce04ff11fef6-LICENSE.XCONSORTIUM.txt": {
+    "mtime": 1796326810.5138884,
+    "seen": 1796326920.6833537,
+    "ast_hash": "f73ef90d9d7e5fb6b5fe64f9a298be05",
+    "semantic_hash": ""
+  },
+  "licenses/ce312f8067a9-MIT-open-group.txt": {
+    "mtime": 1796326810.514423,
+    "seen": 1796326920.6833537,
+    "ast_hash": "fb806ccceafdb127c2cea577b880be52",
+    "semantic_hash": ""
+  },
+  "licenses/cf63a23acca9-GPL-2.0-only.txt": {
+    "mtime": 1796326810.51495,
+    "seen": 1796326920.6833537,
+    "ast_hash": "ffa10f40b98be2c2bc9608f56827ed23",
+    "semantic_hash": ""
+  },
+  "licenses/d7c77e17da3d-LGPL-3.0-only.txt": {
+    "mtime": 1796326810.5196853,
+    "seen": 1796326920.6833537,
+    "ast_hash": "38138baa100d7259934590850bc0406e",
+    "semantic_hash": ""
+  },
+  "licenses/de0fa0c1f4e1-Qt-GPL-exception-1.0.txt": {
+    "mtime": 1796326810.5196853,
+    "seen": 1796326920.6833537,
+    "ast_hash": "4804a2aa54f10a005f23b1e38a32ddc0",
+    "semantic_hash": ""
+  },
+  "licenses/ee7a811a861a-GPL-2.0-only.txt": {
+    "mtime": 1796326810.5216486,
+    "seen": 1796326920.6833537,
+    "ast_hash": "ffa10f40b98be2c2bc9608f56827ed23",
+    "semantic_hash": ""
+  },
+  "licenses/f3a8892b9421-MPL-2.0.txt": {
+    "mtime": 1796326810.5231616,
+    "seen": 1796326920.6833537,
+    "ast_hash": "8761d7bce160c25d9b2f1d0a72ad89a4",
+    "semantic_hash": ""
+  },
+  "licenses/f556e8f14a1c-IJG.txt": {
+    "mtime": 1796326810.5236676,
+    "seen": 1796326920.6833537,
+    "ast_hash": "7cc9466a7f2b5885dee12d4e7cf3d002",
+    "semantic_hash": ""
+  },
+  "licenses/f8c801e7a036-Unicode-3.0.txt": {
+    "mtime": 1796326810.5256662,
+    "seen": 1796326920.6833537,
+    "ast_hash": "c859dd4be2506367816f2293b51ca933",
+    "semantic_hash": ""
+  },
+  "licenses/fb096e293cc6-LICENSE.MiniEngine.txt": {
+    "mtime": 1796326810.5262165,
+    "seen": 1796326920.6833537,
+    "ast_hash": "2d08db7b0bd3e2b3093b925f90f627d5",
+    "semantic_hash": ""
+  },
+  "licenses/ff98909d46ab-LICENSE.WEBGRADIENTS.txt": {
+    "mtime": 1796326810.527283,
+    "seen": 1796326920.6833537,
+    "ast_hash": "befffa92f5f4174813ad3a7702097495",
+    "semantic_hash": ""
+  },
+  "licenses/pyinstaller/COPYING.txt": {
+    "mtime": 1796326810.5300808,
+    "seen": 1796326920.6833537,
+    "ast_hash": "fbe1ff619ae60ea6ec270d83cee85d80",
+    "semantic_hash": ""
+  },
+  "licenses/shiboken6/LicenseRef-Qt-Commercial.txt": {
+    "mtime": 1796326810.5306022,
+    "seen": 1796326920.6833537,
+    "ast_hash": "811d41c87a9c28fe9c0d4ad4a9625485",
+    "semantic_hash": ""
+  },
+  "release/SHA256SUMS.txt": {
+    "mtime": 1796326810.5316463,
+    "seen": 1796326920.6833537,
+    "ast_hash": "306df2b61977f2539a958fed60514e4c",
+    "semantic_hash": ""
+  },
+  "requirements-lock.txt": {
+    "mtime": 1796326810.5321805,
+    "seen": 1796326920.6833537,
+    "ast_hash": "b56fc88d474c3110e403a330869b9028",
+    "semantic_hash": ""
+  },
+  "source/web/LICENSE.txt": {
+    "mtime": 1796326810.5437868,
+    "seen": 1796326920.6833537,
+    "ast_hash": "7e6ed6b59ab2b0069f2da695502aaa0b",
+    "semantic_hash": ""
+  },
+  "source/web/index.html": {
+    "mtime": 1796326810.5506063,
+    "seen": 1796326920.6833537,
+    "ast_hash": "58315fc649c48c0edd848b14541687ef",
+    "semantic_hash": ""
+  },
+  "source/pc/assets/app.svg": {
+    "mtime": 1796326810.5358424,
+    "seen": 1796326920.6833537,
+    "ast_hash": "85903c5483ffbeb309ea4cb79651422b",
+    "semantic_hash": ""
+  },
+  "source/pc/assets/checkmark-dark.png": {
+    "mtime": 1796326810.536356,
+    "seen": 1796326920.6833537,
+    "ast_hash": "a73c8c7c60ba9227d4668a35207f7429",
+    "semantic_hash": ""
+  },
+  "source/pc/assets/checkmark-dark.svg": {
+    "mtime": 1796326810.5368853,
+    "seen": 1796326920.6833537,
+    "ast_hash": "7cbd0d10f1a483affff752087ad3d7ed",
+    "semantic_hash": ""
+  },
+  "source/pc/assets/checkmark-light.png": {
+    "mtime": 1796326810.5368853,
+    "seen": 1796326920.6833537,
+    "ast_hash": "886971b58554d712047a78b7de62dfa6",
+    "semantic_hash": ""
+  },
+  "source/pc/assets/checkmark-light.svg": {
+    "mtime": 1796326810.5368853,
+    "seen": 1796326920.6833537,
+    "ast_hash": "90fa5b49a914951945bfebecf6bcc3a6",
+    "semantic_hash": ""
+  },
+  "source/web/icon.svg": {
+    "mtime": 1796326810.549038,
+    "seen": 1796326920.6833537,
+    "ast_hash": "85903c5483ffbeb309ea4cb79651422b",
+    "semantic_hash": ""
+  }
+}
