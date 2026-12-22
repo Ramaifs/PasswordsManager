@@ -1,0 +1,33 @@
+{
+  "version": "2.0.0",
+  "files": {
+    "PasswordManager-android.apk": {
+      "bytes": 177008,
+      "sha256": "bed4e6b6d24c12d2dbafa41add33858b79a176044715961de90e8f0953d7b8dd"
+    },
+    "PasswordManager-localweb.zip": {
+      "bytes": 14944284,
+      "sha256": "9c5ddbc23995394e0cda4fcaf1bbbf2e7e626e3103b2eb45600892bd8d4e3e1f"
+    },
+    "PasswordManager-portable.zip": {
+      "bytes": 50630906,
+      "sha256": "25e239cb82fcfa9bbe78d3bc6c86cbd22aba24e9dd1378a2faa90a280ce25e79"
+    },
+    "PasswordManager-third-party-sources.zip": {
+      "bytes": 71195913,
+      "sha256": "bfe9756f77ef381b7944b630a35a474e0e0ab47e408d62c19782caec38fe5d81"
+    },
+    "PasswordManager-web.zip": {
+      "bytes": 152718,
+      "sha256": "4bbbf7da514a65b87165d29c8043d4956f0f72af58e336a2a363ed8c22deea0a"
+    },
+    "PasswordsManager.exe": {
+      "bytes": 50140860,
+      "sha256": "226123ca9bc92f2b21b4adc82a9be709a2909b29ee02fa6bc12a34c1827e3ae6"
+    }
+  },
+  "signature": {
+    "algorithm": "Ed25519",
+    "value": "OgAM6Xk9qHrJlz7S21F58vh5hHPwC0ZGBCWm7jheb7fNbeP76Wcg7ddCL4yvn4KidhP3vMVv78ocZ8aAkaYZBQ=="
+  }
+}
